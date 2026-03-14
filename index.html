@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>3 years with DNA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#ffffff;
+text-align:center;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:8px 20px;
+background:#f5f5f5;
+box-shadow:0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* LOGO */
+
+.logo img{
+height:45px;
+}
+
+/* SHARE BUTTON */
+
+.share-btn{
+display:flex;
+align-items:center;
+gap:6px;
+background:none;
+border:none;
+color:#555;
+font-size:15px;
+cursor:pointer;
+}
+
+/* SHARE ICON */
+
+.share-icon{
+width:22px;
+height:22px;
+stroke:#555;
+stroke-width:2;
+fill:none;
+}
+
+/* TITLE */
+
+.title{
+font-family:'Dancing Script',cursive;
+font-size:50px;
+font-weight:700;
+margin:25px 0 30px;
+letter-spacing:1px;
+}
+
+/* IMAGE SECTION */
+
+.section{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin-bottom:70px;
+}
+
+/* IMAGE */
+
+.section img{
+width:85%;
+max-width:900px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* DOWNLOAD BUTTON */
+
+.download-btn{
+margin-top:18px;
+background:black;
+color:white;
+border:none;
+padding:12px 22px;
+border-radius:10px;
+font-size:15px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="LOGO_LINK_HERE">
+</div>
+
+<button class="share-btn" onclick="sharePage()">
+
+<svg class="share-icon" viewBox="0 0 24 24">
+<path d="M12 3v12"/>
+<path d="M8 7l4-4 4 4"/>
+<path d="M5 13v6h14v-6"/>
+</svg>
+
+<span>Chia sẻ</span>
+
+</button>
+
+</header>
+
+<div class="title">
+3 years with DNA
+</div>
+
+<div class="section">
+
+<img src="HINH_1_LINK_HERE">
+
+<a href="HINH_1_LINK_HERE" download>
+<button class="download-btn">Tải xuống</button>
+</a>
+
+</div>
+
+<div class="section">
+
+<img src="HINH_2_LINK_HERE">
+
+<a href="HINH_2_LINK_HERE" download>
+<button class="download-btn">Tải xuống</button>
+</a>
+
+</div>
+
+<script>
+
+function sharePage(){
+
+if(navigator.share){
+navigator.share({
+title:'3 years with DNA',
+url:window.location.href
+});
+}else{
+alert("Thiết bị không hỗ trợ chia sẻ");
+}
+
+}
+
+</script>
+
+</body>
+</html>
